@@ -1,0 +1,12 @@
+[
+  {"query": "How many hours before a slot can a patient cancel for free?", "expected_source": "carevoice_outpatient_manual.pdf", "expected_keyword": "4 hours"},
+  {"query": "What are the Dermatology OPD days and timings?", "expected_source": "carevoice_outpatient_manual.pdf", "expected_keyword": "dermatology"},
+  {"query": "How long must a patient fast before a lipid profile test?", "expected_source": "carevoice_outpatient_manual.pdf", "expected_keyword": "10-12 hours"},
+  {"query": "What is the turnaround time for a CBC blood test?", "expected_source": "carevoice_outpatient_manual.pdf", "expected_keyword": "cbc"},
+  {"query": "How much is a general physician consultation and free follow-up window?", "expected_source": "carevoice_billing_insurance_policy.pdf", "expected_keyword": "500"},
+  {"query": "How long does insurance pre-authorization take?", "expected_source": "carevoice_billing_insurance_policy.pdf", "expected_keyword": "2-4 hours"},
+  {"query": "How long does discharge billing take for insurance versus self-pay?", "expected_source": "carevoice_billing_insurance_policy.pdf", "expected_keyword": "discharge"},
+  {"query": "Which phone number should be called for urgent ambulance dispatch?", "expected_source": "opspilot_emergency_triage_sop.pdf", "expected_keyword": "108"},
+  {"query": "What is the target assessment time for Level 2 emergent triage?", "expected_source": "opspilot_emergency_triage_sop.pdf", "expected_keyword": "level 2"},
+  {"query": "When are ICU visiting hours and what is the pass limit?", "expected_source": "opspilot_emergency_triage_sop.pdf", "expected_keyword": "icu"}
+]
