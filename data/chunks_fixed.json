@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "text": "CAREVOICE BILLING AND INSURANCE POLICY\n3. CONSULTATION FEES AND PAYMENT MODES\nStandard general physician consultation fee is Rs 500 including one follow-up in 5 days.\nAccepted payment modes include UPI, credit/debit cards, net banking, and cash.\nItemized invoices are sent automatically and accessible in Billing History.\nService\nStandard Fee\nFollow-Up Window\nGeneral Physician\nRs 500\n5 days (1 free)\nSpecialist OPD\nRs 800\n7 days (1 free)\nHome Phlebotomy\nRs 100\nN/A\n\n[Table 1]\nService | Standard Fee",
+    "metadata": {
+      "source": "carevoice_billing_insurance_policy.pdf",
+      "page": 1,
+      "section": "CAREVOICE BILLING AND INSURANCE POLICY",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 2,
+    "text": "00\n7 days (1 free)\nHome Phlebotomy\nRs 100\nN/A\n\n[Table 1]\nService | Standard Fee | Follow-Up Window\nGeneral Physician | Rs 500 | 5 days (1 free)\nSpecialist OPD | Rs 800 | 7 days (1 free)\nHome Phlebotomy | Rs 100 | N/A",
+    "metadata": {
+      "source": "carevoice_billing_insurance_policy.pdf",
+      "page": 1,
+      "section": "CAREVOICE BILLING AND INSURANCE POLICY",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 3,
+    "text": "CAREVOICE BILLING AND INSURANCE POLICY\n4. CASHLESS INSURANCE AND PRE-AUTHORIZATION\nCashless hospitalization is supported with empanelled TPA and insurer partners.\nPre-authorization approval generally takes 2 to 4 hours after document submission.\nDischarge billing takes up to 2 hours for self-pay and 4 hours for insurance cases.\nCase Type\nApproval / Settlement Window\nRequired Docs\nPre-Authorization\n2-4 hours\nPolicy ID + Govt ID\nSelf-Pay Discharge\nUp to 2 hours\nDischarge Summary\nInsurance Discharg",
+    "metadata": {
+      "source": "carevoice_billing_insurance_policy.pdf",
+      "page": 2,
+      "section": "CAREVOICE BILLING AND INSURANCE POLICY",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 4,
+    "text": "+ Govt ID\nSelf-Pay Discharge\nUp to 2 hours\nDischarge Summary\nInsurance Discharge\nUp to 4 hours\nFinal Insurer Approval\n\n[Table 1]\nCase Type | Approval / Settlement Window | Required Docs\nPre-Authorization | 2-4 hours | Policy ID + Govt ID\nSelf-Pay Discharge | Up to 2 hours | Discharge Summary\nInsurance Discharge | Up to 4 hours | Final Insurer Approval",
+    "metadata": {
+      "source": "carevoice_billing_insurance_policy.pdf",
+      "page": 2,
+      "section": "CAREVOICE BILLING AND INSURANCE POLICY",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 5,
+    "text": "CAREVOICE OUTPATIENT OPERATIONS MANUAL\n1. APPOINTMENT SCHEDULING AND CANCELLATION POLICY\nOutpatient consultations can be booked via the CareVoice app or reception desk.\nPatients may reschedule or cancel free of charge up to 4 hours before the slot.\nLate cancellations within 4 hours may incur a scheduling fee for specialist slots.\nDepartment\nOPD Days\nTiming\nGeneral Medicine\nMon - Sat\n8:00 AM - 8:00 PM\nCardiology\nMon - Sat\n9:00 AM - 5:00 PM\nDermatology\nTue, Thu, Sat\n10:00 AM - 4:00 PM\n\n[Table 1]\nD",
+    "metadata": {
+      "source": "carevoice_outpatient_manual.pdf",
+      "page": 1,
+      "section": "CAREVOICE OUTPATIENT OPERATIONS MANUAL",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 6,
+    "text": "Sat\n9:00 AM - 5:00 PM\nDermatology\nTue, Thu, Sat\n10:00 AM - 4:00 PM\n\n[Table 1]\nDepartment | OPD Days | Timing\nGeneral Medicine | Mon - Sat | 8:00 AM - 8:00 PM\nCardiology | Mon - Sat | 9:00 AM - 5:00 PM\nDermatology | Tue, Thu, Sat | 10:00 AM - 4:00 PM",
+    "metadata": {
+      "source": "carevoice_outpatient_manual.pdf",
+      "page": 1,
+      "section": "CAREVOICE OUTPATIENT OPERATIONS MANUAL",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 7,
+    "text": "CAREVOICE OUTPATIENT OPERATIONS MANUAL\n2. DIAGNOSTIC LAB AND FASTING GUIDELINES\nRoutine blood tests such as CBC are typically ready within 4 hours.\nFasting blood glucose and lipid profile require 10 to 12 hours of fasting with water only.\nHome sample collection is available between 6:30 AM and 11:00 AM for a Rs 100 fee.\nTest Panel\nFasting Required\nTurnaround Time\nCBC\nNo\n4 hours\nFasting Glucose & Lipid\n10-12 hours\n6 hours\nHbA1c\nNo\n8 hours\n\n[Table 1]\nTest Panel | Fasting Required | Turnaround Time",
+    "metadata": {
+      "source": "carevoice_outpatient_manual.pdf",
+      "page": 2,
+      "section": "CAREVOICE OUTPATIENT OPERATIONS MANUAL",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 8,
+    "text": "ours\nHbA1c\nNo\n8 hours\n\n[Table 1]\nTest Panel | Fasting Required | Turnaround Time\nCBC | No | 4 hours\nFasting Glucose & Lipid | 10-12 hours | 6 hours\nHbA1c | No | 8 hours",
+    "metadata": {
+      "source": "carevoice_outpatient_manual.pdf",
+      "page": 2,
+      "section": "CAREVOICE OUTPATIENT OPERATIONS MANUAL",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 9,
+    "text": "OPSPILOT EMERGENCY AND TRIAGE SOP\n5. EMERGENCY TRIAGE AND AMBULANCE DISPATCH\nEmergency and trauma services operate 24/7 at Gate 1 ground floor.\nCall 108 or the direct cardiac ambulance line 0824-2201999 for urgent dispatch.\nCritical lab or vitals alerts trigger immediate escalation to the triage lead.\nTriage Level\nTarget Assessment\nClinical Scope\nLevel 1 - Resuscitation\nImmediate (0 min)\nCardiac arrest, severe trauma\nLevel 2 - Emergent\nUnder 10 minutes\nChest pain, stroke signs\nLevel 3 - Urgent\nU",
+    "metadata": {
+      "source": "opspilot_emergency_triage_sop.pdf",
+      "page": 1,
+      "section": "OPSPILOT EMERGENCY AND TRIAGE SOP",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 10,
+    "text": "Level 2 - Emergent\nUnder 10 minutes\nChest pain, stroke signs\nLevel 3 - Urgent\nUnder 30 minutes\nHigh fever, fractures\n\n[Table 1]\nTriage Level | Target Assessment | Clinical Scope\nLevel 1 - Resuscitation | Immediate (0 min) | Cardiac arrest, severe trauma\nLevel 2 - Emergent | Under 10 minutes | Chest pain, stroke signs\nLevel 3 - Urgent | Under 30 minutes | High fever, fractures",
+    "metadata": {
+      "source": "opspilot_emergency_triage_sop.pdf",
+      "page": 1,
+      "section": "OPSPILOT EMERGENCY AND TRIAGE SOP",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 11,
+    "text": "OPSPILOT EMERGENCY AND TRIAGE SOP\n6. INPATIENT VISITING AND DISCHARGE PROTOCOL\nGeneral ward visiting hours run daily from 4:00 PM to 7:00 PM.\nICU visits are limited to 15 minutes at 11:00 AM and 5:00 PM with one attendant pass.\nOn-site 24/7 blood bank and pediatric ER coverage remain active overnight.\nUnit\nVisiting Window\nAttendant Limit\nGeneral Ward\n4:00 PM - 7:00 PM\n1 visitor at bedside\nICU\n11:00 AM & 5:00 PM (15m)\n1 room pass\nEmergency Wing\n24/7\n1 family attendant\n\n[Table 1]\nUnit | Visiting W",
+    "metadata": {
+      "source": "opspilot_emergency_triage_sop.pdf",
+      "page": 2,
+      "section": "OPSPILOT EMERGENCY AND TRIAGE SOP",
+      "strategy": "fixed"
+    }
+  },
+  {
+    "id": 12,
+    "text": "1 room pass\nEmergency Wing\n24/7\n1 family attendant\n\n[Table 1]\nUnit | Visiting Window | Attendant Limit\nGeneral Ward | 4:00 PM - 7:00 PM | 1 visitor at bedside\nICU | 11:00 AM & 5:00 PM (15m) | 1 room pass\nEmergency Wing | 24/7 | 1 family attendant",
+    "metadata": {
+      "source": "opspilot_emergency_triage_sop.pdf",
+      "page": 2,
+      "section": "OPSPILOT EMERGENCY AND TRIAGE SOP",
+      "strategy": "fixed"
+    }
+  }
+]
